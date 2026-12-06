@@ -1,6 +1,6 @@
 ---
 # defaults file for stunnel
-stunnel_version: '5.74'
+stunnel_version: '5.82'
 stunnel_mirror: https://www.stunnel.org/downloads
 stunnel_parent_src_dir: /usr/local
 stunnel_conf_dir: /etc/stunnel
@@ -52,3 +52,19 @@ stunnel_checksums:
   '5.72': sha256:3d532941281ae353319735144e4adb9ae489a10b7e309c58a48157f08f42e949
   # https://www.stunnel.org/downloads/stunnel-5.74.tar.gz.sha256
   '5.74': sha256:9bef235ab5d24a2a8dff6485dfd782ed235f4407e9bc8716deb383fc80cd6230
+  # https://www.stunnel.org/archive/5.x/stunnel-5.75.tar.gz.sha256
+  '5.75': sha256:0c1ef0ed85240974dccb94fe74fb92d6383474c7c0d10e8796d1f781a3ba5683
+  # https://www.stunnel.org/archive/5.x/stunnel-5.76.tar.gz.sha256
+  '5.76': sha256:cda37eb4d0fb1e129718ed27ad77b5735e899394ce040bb2be28bbb937fd79e1
+  # https://www.stunnel.org/archive/5.x/stunnel-5.77.tar.gz.sha256
+  '5.77': sha256:ec026f4fae4e0d25b940cc7a9451d925e359e7fd59e9edad20baea66ce45f263
+  # https://www.stunnel.org/archive/5.x/stunnel-5.78.tar.gz.sha256
+  '5.78': sha256:8727e53bb8b7528f850327a2a149158422c02183bc120d1d733cc65b1e2c349d
+  # https://www.stunnel.org/archive/5.x/stunnel-5.79.tar.gz.sha256
+  '5.79': sha256:8ea0de6e5ea76f38ea987fa831c7fd47f7a1f1e7dd465fd6fa8622edf30d3a45
+  # https://www.stunnel.org/archive/5.x/stunnel-5.80.tar.gz.sha256
+  '5.80': sha256:6d0841d48de07cbbaf4a055919065bf7bb5ebc63cc15c97a2c76caa2bf285513
+  # https://www.stunnel.org/archive/5.x/stunnel-5.81.tar.gz.sha256
+  '5.81': sha256:1d1b48fa26a06a5a035ca5ddc7377c75d5d78ad6f3b4886352a84818c854f932
+  # https://www.stunnel.org/downloads/stunnel-5.82.tar.gz.sha256
+  '5.82': sha256:8e7438ccd6b3a2ab05182d0846e112a56a7f557ecdee40de07bf67820008bef7
