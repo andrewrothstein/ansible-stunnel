@@ -30,6 +30,6 @@ dl() {
     printf "  '%s': sha256:%s\n" "$ver" "$hash"
 }
 
-for v in "${@:-5.82}"; do
+for v in "${@:-5.83}"; do
     dl "$v"
 done
