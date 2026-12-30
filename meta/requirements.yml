@@ -1,10 +1,17 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# 3.2.0
 - name: andrewrothstein.unarchivedeps
-  version: 3.0.3
-# installed from GitHub at fixed commits so that these do not depend on Ansible Galaxy
+  src: https://github.com/andrewrothstein/ansible-unarchivedeps.git
+  scm: git
+  version: 38cb51481ddd9e2b35c626f1cf55b032e8ac995e
 # 2.2.0
 - name: andrewrothstein.gcc_toolbox
-  src: https://github.com/andrewrothstein/ansible-gcc_toolbox/archive/f60492dd02f6ff9b408390eace3c01ee6343ec0a.tar.gz
-# v1.2.1
+  src: https://github.com/andrewrothstein/ansible-gcc_toolbox.git
+  scm: git
+  version: f60492dd02f6ff9b408390eace3c01ee6343ec0a
+# v1.3.0
 - name: andrewrothstein.openssl
-  src: https://github.com/andrewrothstein/ansible-openssl/archive/e66fefdf1085b956fba4c097fe41446dfdce3090.tar.gz
+  src: https://github.com/andrewrothstein/ansible-openssl.git
+  scm: git
+  version: 8a36bba8269acf583a9574a5d172883119a55ad6
